@@ -1,0 +1,152 @@
+{
+  "orders": [
+    {
+      "id": "K-1001",
+      "created_at": "2026-11-30T09:10:00+05:00",
+      "payment_status": "pending",
+      "archived": false,
+      "name": "Тестовый покупатель",
+      "phone": "+79000000001",
+      "email": "test-order-1@example.com",
+      "address": "Тестовый адрес, без реального дома",
+      "delivery_method": "delivery",
+      "delivery_zone": "city",
+      "delivery_price": null,
+      "pickup_branch": null,
+      "recipient_self": true,
+      "recipient_phone": "+79000000001",
+      "address_note": "",
+      "delivery_date": "2026-11-30",
+      "delivery_slot": "12:30–13:30",
+      "comment": "Тестовый заказ",
+      "items": [
+        {
+          "product_id": "p-pion",
+          "title": "Пионы в шляпной коробке",
+          "quantity": 1,
+          "price": 5440,
+          "image_url": "/assets/photos/p-pion.svg"
+        }
+      ],
+      "goods_total": 5440,
+      "total": null,
+      "data_consent": true,
+      "offer_accepted": true,
+      "consent_version": "draft",
+      "privacy_version": "draft",
+      "offer_version": "draft",
+      "consent_at": "2026-11-30T09:10:00+05:00"
+    },
+    {
+      "id": "K-1002",
+      "created_at": "2026-11-29T15:00:00+05:00",
+      "payment_status": "succeeded",
+      "archived": false,
+      "name": "Тестовый покупатель",
+      "phone": "+79000000001",
+      "email": "test-order-2@example.com",
+      "address": "Тестовый адрес, без реального дома",
+      "delivery_method": "delivery",
+      "delivery_zone": "rail",
+      "delivery_price": null,
+      "pickup_branch": null,
+      "recipient_self": false,
+      "recipient_phone": "+79000000002",
+      "address_note": "",
+      "delivery_date": "2026-12-01",
+      "delivery_slot": "15:30–16:30",
+      "comment": "Тестовый заказ, другой получатель",
+      "items": [
+        {
+          "product_id": "p-tyulpany",
+          "title": "Тюльпаны",
+          "quantity": 1,
+          "price": 2400,
+          "image_url": "/assets/photos/p-tyulpany.svg"
+        }
+      ],
+      "goods_total": 2400,
+      "total": null,
+      "data_consent": true,
+      "offer_accepted": true,
+      "consent_version": "draft",
+      "privacy_version": "draft",
+      "offer_version": "draft",
+      "consent_at": "2026-11-29T15:00:00+05:00"
+    },
+    {
+      "id": "K-1003",
+      "created_at": "2026-11-28T12:00:00+05:00",
+      "payment_status": "canceled",
+      "archived": false,
+      "name": "Тестовый покупатель",
+      "phone": "+79000000001",
+      "email": "test-order-3@example.com",
+      "address": "",
+      "delivery_method": "surprise",
+      "delivery_zone": "surprise-city",
+      "delivery_price": null,
+      "pickup_branch": null,
+      "recipient_self": false,
+      "recipient_phone": "+79000000003",
+      "address_note": "Тестовая подсказка об адресе, без реального дома",
+      "delivery_date": "2026-12-02",
+      "delivery_slot": "18:30–19:30",
+      "comment": "Тестовый сюрприз",
+      "items": [
+        {
+          "product_id": "p-mishka",
+          "title": "Мягкая игрушка",
+          "quantity": 1,
+          "price": 1500,
+          "image_url": "/assets/photos/p-mishka.svg"
+        }
+      ],
+      "goods_total": 1500,
+      "total": null,
+      "data_consent": true,
+      "offer_accepted": true,
+      "consent_version": "draft",
+      "privacy_version": "draft",
+      "offer_version": "draft",
+      "consent_at": "2026-11-28T12:00:00+05:00"
+    },
+    {
+      "id": "K-1004",
+      "created_at": "2026-11-27T11:00:00+05:00",
+      "payment_status": "mismatch",
+      "archived": false,
+      "name": "Тестовый покупатель",
+      "phone": "+79000000004",
+      "email": "test-order-4@example.com",
+      "address": "",
+      "delivery_method": "pickup",
+      "delivery_zone": null,
+      "delivery_price": 0,
+      "pickup_branch": "lenina",
+      "recipient_self": true,
+      "recipient_phone": "+79000000004",
+      "address_note": "",
+      "delivery_date": "2026-12-03",
+      "delivery_slot": "11:00–12:00",
+      "comment": "Тестовый самовывоз",
+      "items": [
+        {
+          "product_id": "p-lilii",
+          "title": "Лилии, только самовывоз",
+          "quantity": 1,
+          "price": 4800,
+          "image_url": "/assets/photos/p-lilii.svg"
+        }
+      ],
+      "goods_total": 4800,
+      "total": 4800,
+      "data_consent": true,
+      "offer_accepted": true,
+      "consent_version": "draft",
+      "privacy_version": "draft",
+      "offer_version": "draft",
+      "consent_at": "2026-11-27T11:00:00+05:00"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+.legal-banner {
+  margin: 24px 0;
+  padding: 14px 16px;
+  background: var(--bg-olive-light);
+  color: var(--text-olive);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.legal-doc {
+  max-width: 760px;
+  padding-bottom: 48px;
+}
+
+.legal-doc h1 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  margin: 12px 0 8px;
+}
+
+.legal-doc .date {
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.legal-doc h2 {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin: 28px 0 8px;
+}
+
+.legal-doc p,
+.legal-doc li {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.legal-doc ul {
+  padding-left: 1.2rem;
+}
