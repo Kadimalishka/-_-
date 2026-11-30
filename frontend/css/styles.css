@@ -141,8 +141,7 @@ h1, h2, h3, .wordmark {
 
 #studios,
 #delivery,
-#contacts,
-#admin {
+#contacts {
   scroll-margin-top: calc(var(--header-height) + 8px);
 }
 

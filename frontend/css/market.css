@@ -187,84 +187,6 @@
   margin: 0 0 8px;
 }
 
-#admin {
-  display: none;
-}
-
-body:has(#admin:target) #admin,
-body.admin-on #admin {
-  display: block;
-  width: min(var(--container-max), calc(100% - 32px));
-  margin-inline: auto;
-  padding: 16px 0 56px;
-  scroll-margin-top: calc(var(--header-height) + 8px);
-}
-
-#admin h1 {
-  font-family: var(--font-serif);
-  font-weight: 500;
-  font-size: clamp(2.4rem, 5vw, 3.6rem);
-  letter-spacing: -0.03em;
-  line-height: 0.95;
-  margin: 0 0 12px;
-}
-
-body:has(#admin:target) #shop-app,
-body.admin-on #shop-app {
-  display: none;
-}
-
-body:has(#admin:target) .page-pad,
-body.admin-on .page-pad {
-  padding-right: 0;
-}
-
-.admin {
-  padding: 20px 0 56px;
-}
-
-.admin-test {
-  background: var(--bg-olive-light);
-  color: var(--text-olive);
-  padding: 12px 14px;
-  border-radius: var(--radius-sm);
-}
-
-.admin-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin: 14px 0;
-}
-
-.admin-tabs button {
-  min-height: 44px;
-  border: 0;
-  background: transparent;
-  border-bottom: 2px solid transparent;
-  padding: 0 10px;
-  font-weight: 600;
-}
-
-.admin-tabs button[aria-selected="true"] {
-  border-bottom-color: var(--bg-olive);
-  color: var(--text-olive);
-}
-
-.admin-help {
-  background: var(--bg-sand-light);
-  border-radius: var(--radius-md);
-  padding: 8px 14px;
-}
-
-.admin-row {
-  display: grid;
-  gap: 8px;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.admin-row img,
 .order-card img {
   width: 64px;
   height: 80px;
@@ -366,10 +288,5 @@ body.admin-on .page-pad {
   .detail-grid,
   .split {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .admin-row {
-    grid-template-columns: 72px 1.4fr 1fr auto;
-    align-items: center;
   }
 }

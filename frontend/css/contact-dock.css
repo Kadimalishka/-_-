@@ -29,8 +29,6 @@
 }
 
 body:has(dialog[open]) .contact-dock,
-body.admin-on .contact-dock,
-body:has(#admin:target) .contact-dock,
 .contact-dock.is-hidden {
   display: none;
 }
