@@ -1,0 +1,200 @@
+{
+  "zones": [
+    {
+      "id": "city",
+      "name": "По городу",
+      "price": null,
+      "sample": true
+    },
+    {
+      "id": "rail",
+      "name": "Ж/Д, Чёрный мыс",
+      "price": null,
+      "sample": true
+    },
+    {
+      "id": "hydro",
+      "name": "Гидростроитель",
+      "price": null,
+      "sample": true
+    },
+    {
+      "id": "airport",
+      "name": "Аэропорт",
+      "price": null,
+      "sample": true
+    },
+    {
+      "id": "belyj",
+      "name": "Белый Яр / Снежный",
+      "price": null,
+      "sample": true
+    },
+    {
+      "id": "barsovo",
+      "name": "Барсово",
+      "price": null,
+      "sample": true
+    },
+    {
+      "id": "solnechny",
+      "name": "пос. Солнечный",
+      "price": null,
+      "sample": true
+    }
+  ],
+  "surprise_zones": [
+    {
+      "id": "surprise-city",
+      "name": "Сюрприз по городу",
+      "price": null,
+      "sample": true
+    },
+    {
+      "id": "surprise-out",
+      "name": "Сюрприз за городом",
+      "price": null,
+      "sample": true
+    }
+  ],
+  "free_from": null,
+  "pickup": [
+    {
+      "id": "lenina",
+      "name": "Кактус",
+      "short": "Ленина, 18",
+      "address": "Сургут, проспект Ленина, 18",
+      "details": "[…]",
+      "hours": "ежедневно, 08:00–21:00",
+      "phone": "+7 (922) 775-48-52"
+    },
+    {
+      "id": "unconfirmed",
+      "name": "[Вторая точка — нет на карточке]",
+      "short": "[…]",
+      "address": "[…]",
+      "details": "[…]",
+      "hours": "[…]",
+      "phone": "[…]"
+    }
+  ],
+  "payment_mode": "mock",
+  "slots": [
+    {
+      "start": "09:30",
+      "minutes": 60,
+      "label": "09:30–10:30"
+    },
+    {
+      "start": "10:30",
+      "minutes": 60,
+      "label": "10:30–11:30"
+    },
+    {
+      "start": "11:30",
+      "minutes": 60,
+      "label": "11:30–12:30"
+    },
+    {
+      "start": "12:30",
+      "minutes": 60,
+      "label": "12:30–13:30"
+    },
+    {
+      "start": "13:30",
+      "minutes": 60,
+      "label": "13:30–14:30"
+    },
+    {
+      "start": "14:30",
+      "minutes": 60,
+      "label": "14:30–15:30"
+    },
+    {
+      "start": "15:30",
+      "minutes": 60,
+      "label": "15:30–16:30"
+    },
+    {
+      "start": "16:30",
+      "minutes": 60,
+      "label": "16:30–17:30"
+    },
+    {
+      "start": "17:30",
+      "minutes": 60,
+      "label": "17:30–18:30"
+    },
+    {
+      "start": "18:30",
+      "minutes": 60,
+      "label": "18:30–19:30"
+    },
+    {
+      "start": "19:30",
+      "minutes": 60,
+      "label": "19:30–20:30"
+    }
+  ],
+  "pickup_slots": [
+    {
+      "start": "09:00",
+      "minutes": 60,
+      "label": "09:00–10:00"
+    },
+    {
+      "start": "10:00",
+      "minutes": 60,
+      "label": "10:00–11:00"
+    },
+    {
+      "start": "11:00",
+      "minutes": 60,
+      "label": "11:00–12:00"
+    },
+    {
+      "start": "12:00",
+      "minutes": 60,
+      "label": "12:00–13:00"
+    },
+    {
+      "start": "13:00",
+      "minutes": 60,
+      "label": "13:00–14:00"
+    },
+    {
+      "start": "14:00",
+      "minutes": 60,
+      "label": "14:00–15:00"
+    },
+    {
+      "start": "15:00",
+      "minutes": 60,
+      "label": "15:00–16:00"
+    },
+    {
+      "start": "16:00",
+      "minutes": 60,
+      "label": "16:00–17:00"
+    },
+    {
+      "start": "17:00",
+      "minutes": 60,
+      "label": "17:00–18:00"
+    },
+    {
+      "start": "18:00",
+      "minutes": 60,
+      "label": "18:00–19:00"
+    },
+    {
+      "start": "19:00",
+      "minutes": 60,
+      "label": "19:00–20:00"
+    }
+  ],
+  "booking_days": 60,
+  "lead_minutes": 60,
+  "timezone": "Asia/Yekaterinburg",
+  "sample_zones": true
+}

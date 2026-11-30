@@ -1,0 +1,36 @@
+{
+  "branches": [
+    {
+      "id": "lenina",
+      "name": "Кактус",
+      "short": "Ленина, 18",
+      "address": "Сургут, проспект Ленина, 18",
+      "full_address": "Ханты-Мансийский автономный округ, Сургут, проспект Ленина, 18",
+      "details": "[…]",
+      "hours": "ежедневно, 08:00–21:00",
+      "phone": "+7 (922) 775-48-52",
+      "phone_href": "tel:+79227754852",
+      "wheelchair": "доступно",
+      "lat": 61.247307,
+      "lng": 73.405714,
+      "verified": true,
+      "map_url": "https://yandex.ru/maps/org/kaktus/1380840091/"
+    },
+    {
+      "id": "unconfirmed",
+      "name": "[Вторая точка — нет на карточке]",
+      "short": "[…]",
+      "address": "[…]",
+      "full_address": "[…]",
+      "details": "[…]",
+      "hours": "[…]",
+      "phone": "[…]",
+      "phone_href": "",
+      "wheelchair": "[…]",
+      "lat": null,
+      "lng": null,
+      "verified": false,
+      "map_url": ""
+    }
+  ]
+}

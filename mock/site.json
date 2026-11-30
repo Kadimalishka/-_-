@@ -1,0 +1,31 @@
+{
+  "hero_slides": [
+    {
+      "image_url": "/-_-/assets/photos/hero-studio.svg",
+      "mobile_image_url": "/-_-/assets/photos/hero-studio-m.svg",
+      "alt": "Иллюстрация-заглушка: букет. Фото студии не предоставлено."
+    },
+    {
+      "image_url": "/-_-/assets/photos/hero-pack.svg",
+      "mobile_image_url": "/-_-/assets/photos/hero-pack-m.svg",
+      "alt": "Иллюстрация-заглушка: букет в упаковке. Фото студии не предоставлено."
+    },
+    {
+      "image_url": "/-_-/assets/photos/hero-shop.svg",
+      "mobile_image_url": "/-_-/assets/photos/hero-shop-m.svg",
+      "alt": "Иллюстрация-заглушка: витрина с букетом. Фото студии на Ленина, 18, не предоставлено."
+    },
+    {
+      "image_url": "/-_-/assets/photos/hero-card.svg",
+      "mobile_image_url": "/-_-/assets/photos/hero-card-m.svg",
+      "alt": "Иллюстрация-заглушка: открытка к букету. Фото студии не предоставлено."
+    }
+  ],
+  "offers_image_url": "/-_-/assets/photos/offers.svg",
+  "offers_image_alt": "Иллюстрация-заглушка плитки «Предложения»",
+  "search": {
+    "yandex": "",
+    "google": ""
+  },
+  "telegram_ids": []
+}

@@ -1,0 +1,18 @@
+/* Свет из окна: неподвижный слой, без своих цветов вне токенов. */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 42% 28% at 8% -8%, color-mix(in srgb, var(--accent-gold) 28%, transparent), transparent 70%),
+    radial-gradient(ellipse 36% 32% at 100% 0%, color-mix(in srgb, var(--bg-olive-light) 80%, white), transparent 62%),
+    radial-gradient(ellipse 24% 18% at 70% 110%, color-mix(in srgb, var(--bg-sand) 70%, transparent), transparent 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::after {
+    background: none;
+  }
+}
